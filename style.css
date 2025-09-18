@@ -1,0 +1,124 @@
+*{
+  background-color: rgb(32,19,19);
+  color: white;
+}
+
+body{
+  text-decoration: none;
+  margin-top: 100px;
+  margin-left: 100px;
+  margin-right: 100px;
+}
+
+h1{
+  font-family: sans-serif;
+  font-size: 45px;
+  margin-top: 100;
+  margin-bottom: 25px;
+}
+button{
+  border-radius: 10px;
+  border: 1px solid white;
+  background: none;
+}
+a{
+  color: rgb(255,231,149);
+}
+
+
+.thou {
+  font-family: sans-serif;
+  font-size: 20px;
+  margin-top: 2px;
+  margin-bottom: 30px;
+}
+.button {
+margin-top: 40px;
+margin-bottom: 25px;
+font-family: sans-serif;
+font-size: 12px;
+}
+
+.Johny {
+  font-family: sans-serif;
+  font-size: 20px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.glue {
+  font-family: sans-serif;
+  font-size: 35px;
+  margin-top: 50px;
+  margin-bottom: 5px;
+}
+
+.super {
+  font-family: sans-serif;
+  font-size: 20px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.options {
+  font-family: sans-serif;
+  font-size: 20px;
+  text-transform: uppercase;
+  margin-top: 15px;
+  margin-bottom: 100px;
+}
+
+
+.doc{
+  font-family: sans-serif;
+  font-size: 35px;
+  margin-bottom: 5px;
+}
+
+.how {
+  font-family: sans-serif;
+  font-size: 20px;
+  margin-top: 5px;
+}
+
+.ven {
+ font-family: sans-serif;
+  font-size: 20px;
+  margin-bottom: 3px;
+}
+
+.design {
+  font-family: sans-serif;
+  font-size: 25px;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+}
+
+.lesson {
+  font-family: sans-serif;
+  font-size: 35px;
+  margin-bottom: 1px;
+}
+
+.we {
+  font-family: sans-serif;
+  font-size: 20px;
+  margin-bottom: 1px;
+}
+
+.d {
+  font-family: sans-serif;
+  font-size: 20px;
+  padding-bottom: 2px;
+}
+
+.ai {
+  font-family: sans-serif;
+  font-size: 20px;
+  padding-bottom: 2px;
+}
+
+.image{
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
